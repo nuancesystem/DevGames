@@ -37,5 +37,9 @@
 - Simulação de compras
 - Navegação entre os produtos
 
+---
+📁 Estrutura do projeto
+
+<img width="608" height="370" alt="image" src="https://github.com/user-attachments/assets/5462f90a-7aaf-4c7b-a984-3e02fe5634f9" />
 
 
