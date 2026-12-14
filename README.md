@@ -17,4 +17,14 @@
 - HTML
 - CSS
 - JavaScript
+
+---
+
+## 🚀 Objetivos
+
+- Aplicar conceitos de lógica de programação
+- Desenvolver interfaces web
+- Manipular com organização e estruturação de código
+- Utilizar Git e GitHub para versionamento
+
 ---
