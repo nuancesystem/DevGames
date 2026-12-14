@@ -28,7 +28,7 @@
 - Utilizar Git e GitHub para versionamento
 
 ---
-## ⚙️
+## ⚙️ Funcionalidades
 
 - Catálogo de jogos
 - Exibição de imagens e preços
