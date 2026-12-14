@@ -42,4 +42,22 @@
 
 <img width="208" height="170" alt="image" src="https://github.com/user-attachments/assets/5462f90a-7aaf-4c7b-a984-3e02fe5634f9" />
 
+---
+## 📚 Conhecimentos apliados
+
+- Variáveis e tipos de dados
+- Operadores aritméticos e relacionais
+- Estruturas de condicionais
+- Estruturas de repetição
+- Arrays e funções
+- Manipulação DOM (básica)
+- Eventos em JS
+- Estilização com CSS
+
+<p align ="center">
+<strong> DevGames | Desenvolvido por: Eduardo Morais | São Leopoldo 14/12/2026 </strong>
+
+</p>
+
+
 
