@@ -28,3 +28,14 @@
 - Utilizar Git e GitHub para versionamento
 
 ---
+## ⚙️
+
+- Catálogo de jogos
+- Exibição de imagens e preços
+- Apresentação de informações de produtos
+- Interação com elementos de inteface
+- Simulação de compras
+- Navegação entre os produtos
+
+
+
